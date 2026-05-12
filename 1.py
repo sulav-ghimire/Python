@@ -1,6 +1,0 @@
-num = float(input("Enter a decimal number: "))
-integer_num = int(num)
-string_num = str(num)
-print(f"Original float: {num}")
-print(f"Converted to integer: {integer_num}")
-print(f'Converted to string: "{string_num}"')
